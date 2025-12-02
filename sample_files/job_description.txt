@@ -1,0 +1,36 @@
+Data Scientist
+
+Company: TechInnovate Solutions
+Location: Remote
+Employment Type: Full-time
+
+Job Description:
+We are seeking a skilled Data Scientist to join our growing analytics team. The ideal candidate will have strong experience in machine learning, statistical analysis, and data visualization. You will work closely with cross-functional teams to extract insights from complex datasets and develop predictive models to solve business problems.
+
+Required Skills:
+- Master's degree or PhD in Computer Science, Statistics, or related field
+- 3+ years of experience in data science or related role
+- Proficiency in Python and its data science libraries (NumPy, Pandas, Scikit-learn)
+- Experience with machine learning algorithms and statistical modeling
+- Strong knowledge of SQL and database systems
+- Experience with data visualization tools (Tableau, PowerBI, or similar)
+- Excellent problem-solving and analytical thinking skills
+- Strong communication skills to present findings to technical and non-technical stakeholders
+
+Preferred Qualifications:
+- Experience with deep learning frameworks (TensorFlow, PyTorch)
+- Knowledge of big data technologies (Hadoop, Spark)
+- Experience with cloud platforms (AWS, Azure, GCP)
+- Background in NLP or computer vision
+- Experience with A/B testing and experimental design
+- Knowledge of software development best practices (version control, CI/CD)
+
+Responsibilities:
+- Develop and implement machine learning models to solve complex business problems
+- Clean, preprocess, and analyze large datasets to extract meaningful insights
+- Create data visualizations and dashboards to communicate findings
+- Collaborate with engineering teams to deploy models to production
+- Stay current with the latest advancements in data science and machine learning
+- Mentor junior data scientists and analysts
+
+If you are passionate about using data to drive business decisions and have the technical skills to transform raw data into actionable insights, we want to hear from you!
